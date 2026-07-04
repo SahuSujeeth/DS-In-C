@@ -16,7 +16,7 @@ int lastOccurance(int arr[], int n, int x)
         }
         else
         {
-            if (mid == 0 || arr[mid + 1] != arr[mid])
+            if (mid == n-1 || arr[mid + 1] != arr[mid])
             {
                 return mid;
             }
